@@ -1,0 +1,44 @@
+{
+    "menu":[
+        {"id":1,"title":"home","href":"#"},
+        {"id":2,"title":"products","href":"#"},
+        {"id":3,"title":"Gllery","href":"#"},
+        {"id":4,"title":"About","href":"#"}
+
+    ]
+    , "slider":[
+      {"id":1,"imgsrc":"https://cdn.nody.ir/files/2025/05/30/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%B9%DA%A9%D8%B3-%D8%B4%DB%8C%DA%A9-%D8%A8%D8%A7-%D9%85%D8%AA%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D8%AA%D9%86-1748632208.webp" ,"imgalt":"anime","title":"Little Girl1","description":"🌸 She dreams of flying among the stars, with her heart full of magic and hope."},
+
+      
+      {"id":2,"imgsrc":"https://golimood.com/wp-content/uploads/2024/06/aks-porofail-kartoni-10.jpg" ,"imgalt":"anime1","title":"Little Girl2","description":"🌈 Every smile she gives paints the world a little brighter."},
+
+
+      {"id":3,"imgsrc":"https://cdn.nody.ir/files/2025/02/06/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%DA%A9%DB%8C%D9%88%D8%AA-1738791725.jpg" ,"imgalt":"anime2","title":"Little Girl3","description":"🍀 She believes even the smallest wish can bloom into something beautiful."},
+
+
+      {"id":4,"imgsrc":"https://cdn.nody.ir/files/2024/04/21/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-1713715510.jpg" ,"imgalt":"anime3","title":"Little Girl4","description":"🦋 Her laughter dances in the air like tiny sparkles of sunlight."},
+
+
+      {"id":5,"imgsrc":"https://banuzi.com/wp-content/uploads/2025/04/%D8%B2%DB%8C%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D9%87%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%AC%D8%B0%D8%A7%D8%A8-3-1024x1024.jpg" ,"imgalt":"anime4","title":"Little Girl5","description":"🌙 At night, she whispers her secrets to the moon and listens to its soft replies."},
+
+
+      {"id":6,"imgsrc":"https://banuzi.com/wp-content/uploads/2025/04/%D8%B2%DB%8C%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D9%87%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%AC%D8%B0%D8%A7%D8%A8-4-1024x1024.jpg" ,"imgalt":"anime5","title":"Little Girl6","description":"💫 Though small, her courage shines brighter than any shooting star."},
+      {"id":7,"imgsrc":"https://cdn.nody.ir/files/2025/05/30/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%B9%DA%A9%D8%B3-%D8%B4%DB%8C%DA%A9-%D8%A8%D8%A7-%D9%85%D8%AA%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D8%AA%D9%86-1748632208.webp" ,"imgalt":"anime","title":"Little Girl1","description":"🌸 She dreams of flying among the stars, with her heart full of magic and hope."},
+
+      
+      {"id":8,"imgsrc":"https://golimood.com/wp-content/uploads/2024/06/aks-porofail-kartoni-10.jpg" ,"imgalt":"anime1","title":"Little Girl2","description":"🌈 Every smile she gives paints the world a little brighter."},
+
+
+      {"id":9,"imgsrc":"https://cdn.nody.ir/files/2025/02/06/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%DA%A9%DB%8C%D9%88%D8%AA-1738791725.jpg" ,"imgalt":"anime2","title":"Little Girl3","description":"🍀 She believes even the smallest wish can bloom into something beautiful."},
+
+
+      {"id":10,"imgsrc":"https://cdn.nody.ir/files/2024/04/21/nody-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-1713715510.jpg" ,"imgalt":"anime3","title":"Little Girl4","description":"🦋 Her laughter dances in the air like tiny sparkles of sunlight."},
+
+
+      {"id":11,"imgsrc":"https://banuzi.com/wp-content/uploads/2025/04/%D8%B2%DB%8C%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D9%87%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%AC%D8%B0%D8%A7%D8%A8-3-1024x1024.jpg" ,"imgalt":"anime4","title":"Little Girl5","description":"🌙 At night, she whispers her secrets to the moon and listens to its soft replies."},
+
+
+      {"id":12,"imgsrc":"https://banuzi.com/wp-content/uploads/2025/04/%D8%B2%DB%8C%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D9%87%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%B9%D8%B1%D9%88%D8%B3%DA%A9%DB%8C-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA%D9%88%D9%86%DB%8C-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86%D9%87-%D8%AC%D8%B0%D8%A7%D8%A8-4-1024x1024.jpg" ,"imgalt":"anime5","title":"Little Girl6","description":"💫 Though small, her courage shines brighter than any shooting star."}
+    ]
+
+}
